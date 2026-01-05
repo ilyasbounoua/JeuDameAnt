@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"jeudameant","l":"Board"},{"p":"jeudameant","l":"Color","k":"9"},{"p":"jeudameant","l":"Game"},{"p":"jeudameant","l":"Move"},{"p":"jeudameant","l":"Piece"},{"p":"jeudameant","l":"Player"}];updateSearchResults();
